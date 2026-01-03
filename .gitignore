@@ -1,1 +1,12 @@
 .env
+
+# n8n & Database Data
+postgres_storage/
+qdrant_storage/
+ollama_storage/
+
+# Nginx Proxy Manager Data (Sensitive!)
+npm/
+
+# Local Shared Files
+shared/
